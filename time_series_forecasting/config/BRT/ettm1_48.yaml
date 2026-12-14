@@ -1,0 +1,34 @@
+# data
+data: ETTm1
+features: M
+freq: t 
+
+seq_len: 96
+mem_len: 48
+pred_len: 48
+ext_len: 0
+
+# model
+d_model: 512
+num_layers: 3
+recurrent_layer: 1
+d_head: 64
+d_state: 512
+n_heads: 8
+n_state: 128
+n_chunk: 2
+dropout: 0.1
+d_s: 2
+
+# training
+epochs: 8
+scheduler: default
+pre_lnorm: False
+same_length: False
+batch_train: 64
+batch_test: 128
+lr: 0.0001
+
+# pe setting
+temp_enc: True
+pos_enc: True

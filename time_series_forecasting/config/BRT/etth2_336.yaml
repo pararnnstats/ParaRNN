@@ -1,0 +1,33 @@
+# data
+data: ETTh2
+features: M 
+
+seq_len: 336
+mem_len: 168
+pred_len: 336
+ext_len: 0
+
+# model
+d_model: 512
+num_layers: 5
+recurrent_layer: 3
+d_head: 64
+d_state: 512
+n_heads: 8
+n_state: 128
+n_chunk: 3
+dropout: 0.1
+d_s: 2
+
+# training
+epochs: 8
+scheduler: default
+pre_lnorm: False
+same_length: False
+batch_train: 32
+batch_test: 32
+lr: 0.0001
+
+# pe setting
+temp_enc: True
+pos_enc: True

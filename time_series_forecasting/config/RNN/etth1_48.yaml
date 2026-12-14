@@ -1,0 +1,22 @@
+# data
+data: ETTh1 
+features: M
+seq_len: 96
+pred_len: 48
+
+# model
+num_layers: 2
+hidden_size: 128
+embed_size: 128
+d_s: 2
+dropout: 0.1
+dropout_rnn: 0.1
+dropout_embed: 0.1
+
+# training
+epochs: 200
+clip: 1
+lr: 0.0002
+batch_train: 128
+batch_test: 256
+log_interval: 10
