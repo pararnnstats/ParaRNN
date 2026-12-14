@@ -1,0 +1,31 @@
+seq_len: 1024
+mem_len: 0
+pred_len: 1
+ext_len: 0
+dec_in: 3
+c_out: 10
+
+# model
+d_model: 256
+num_layers: 4
+recurrent_layer: 2
+d_head: 32
+d_state: 256
+n_heads: 8
+n_state: 32
+n_chunk: 2
+dropout: 0.1
+d_s: 2
+
+# training
+epochs: 100
+scheduler: default
+pre_lnorm: False
+same_length: False
+batch_train: 64
+batch_test: 128
+lr: 0.0001
+
+# pe setting
+temp_enc: False
+pos_enc: True
